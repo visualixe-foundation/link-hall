@@ -337,6 +337,13 @@ export const sites: Site[] = [
     category: "Movies & Watch",
     tags: ["movies", "streaming", "tv", "anime", "drama", "hd"],
   },
+  {
+    name: "MyAnimeList",
+    url: "https://myanimelist.net/",
+    description: "Anime and manga database, ratings, reviews, and tracking.",
+    category: "Movies & Watch",
+    tags: ["anime", "manga", "database", "ratings", "tracking"],
+  },
 
   // Torrents
   {
