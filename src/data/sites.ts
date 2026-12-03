@@ -254,7 +254,7 @@ export const sites: Site[] = [
     url: "https://www.khanacademy.org",
     description: "Free lessons and practice across math, science, and more.",
     category: "Learning",
-    tags: ["education", "courses", "free"],
+    tags: ["coding", "courses", "programming"],
   },
   {
     name: "Codecademy",
@@ -525,6 +525,13 @@ export const sites: Site[] = [
     description: "Sports drink brand by Coca-Cola.",
     category: "Shopping",
     tags: ["drinks", "sports", "hydration"],
+  },
+  {
+    name: "CeraVe",
+    url: "https://www.cerave.com/",
+    description: "Dermatologist-developed skincare with ceramides for healthy skin barrier.",
+    category: "Shopping",
+    tags: ["skincare", "moisturizer", "dermatology", "ceramide"],
   },
 
   // Fashion
