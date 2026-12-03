@@ -254,7 +254,7 @@ export const sites: Site[] = [
     url: "https://www.khanacademy.org",
     description: "Free lessons and practice across math, science, and more.",
     category: "Learning",
-    tags: ["coding", "courses", "programming"],
+    tags: ["education", "courses", "free"],
   },
   {
     name: "Codecademy",
