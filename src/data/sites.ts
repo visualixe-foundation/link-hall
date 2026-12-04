@@ -213,27 +213,6 @@ export const sites: Site[] = [
     tags: ["screen recording", "mac", "demos", "video"],
   },
   {
-    name: "Cleanup.pictures",
-    url: "https://cleanup.pictures",
-    description: "AI tool to remove unwanted objects, people, or text from photos.",
-    category: "Tools",
-    tags: ["ai", "photo", "remove", "edit"],
-  },
-  {
-    name: "SkySnail",
-    url: "https://skysnail.io",
-    description: "AI thumbnail generator for YouTube and social video covers.",
-    category: "Tools",
-    tags: ["thumbnail", "youtube", "ai", "design"],
-  },
-  {
-    name: "ViralityAI",
-    url: "https://viralityai.net",
-    description: "Find viral content ideas across Instagram, TikTok, and YouTube by keyword.",
-    category: "Tools",
-    tags: ["viral", "content", "social", "research"],
-  },
-  {
     name: "Pomelli",
     url: "https://labs.google.com/pomelli/about",
     description: "Google Labs AI tool for on-brand marketing campaigns and creatives.",
@@ -248,27 +227,6 @@ export const sites: Site[] = [
     description: "Free classroom hub for assignments, materials, and class communication.",
     category: "Learning",
     tags: ["education", "google", "school"],
-  },
-  {
-    name: "Khan Academy",
-    url: "https://www.khanacademy.org",
-    description: "Free lessons and practice across math, science, and more.",
-    category: "Learning",
-    tags: ["education", "courses", "free"],
-  },
-  {
-    name: "Codecademy",
-    url: "https://www.codecademy.com",
-    description: "Interactive coding courses for web, data, and programming skills.",
-    category: "Learning",
-    tags: ["coding", "courses", "programming"],
-  },
-  {
-    name: "Alison",
-    url: "https://alison.com",
-    description: "Free online courses and certificates across many subjects.",
-    category: "Learning",
-    tags: ["courses", "certificates", "education"],
   },
 
   // Sports
@@ -497,13 +455,6 @@ export const sites: Site[] = [
     tags: ["git", "code", "open-source"],
   },
   {
-    name: "Koha",
-    url: "https://koha.wtf",
-    description: "Personal site of AI educator and developer advocate Joshua Omobola.",
-    category: "Dev & Tech",
-    tags: ["portfolio", "ai", "developer", "education"],
-  },
-  {
     name: "OneCompiler",
     url: "https://onecompiler.com",
     description: "Free online compiler and IDE for 70+ programming languages.",
@@ -565,13 +516,6 @@ export const sites: Site[] = [
   },
 
   // Fun
-  {
-    name: "Bored Panda",
-    url: "https://www.boredpanda.com",
-    description: "Viral stories, art, and entertainment from around the web.",
-    category: "Fun",
-    tags: ["viral", "stories", "art", "entertainment"],
-  },
   {
     name: "Now I Know",
     url: "https://nowiknow.com",
