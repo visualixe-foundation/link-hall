@@ -302,6 +302,20 @@ export const sites: Site[] = [
     category: "Movies & Watch",
     tags: ["anime", "manga", "database", "ratings", "tracking"],
   },
+  {
+    name: "NovaShow",
+    url: "https://novashow.live/",
+    description: "Free streaming of movies and TV shows — fast, no sign-up required.",
+    category: "Movies & Watch",
+    tags: ["movies", "streaming", "tv", "free", "hd"],
+  },
+  {
+    name: "BingeBang",
+    url: "https://bingebang.sx/",
+    description: "Free movies and TV shows in HD and 4K — no account needed, multiple servers.",
+    category: "Movies & Watch",
+    tags: ["movies", "streaming", "tv", "hd", "4k", "free"],
+  },
 
   // Torrents
   {
