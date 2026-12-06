@@ -498,6 +498,20 @@ export const sites: Site[] = [
     category: "Shopping",
     tags: ["skincare", "moisturizer", "dermatology", "ceramide"],
   },
+  {
+    name: "KiKUU",
+    url: "https://www.kikuu.co.tz/",
+    description: "African online shopping mall — electronics, fashion, phones, and more for Tanzania and beyond.",
+    category: "Shopping",
+    tags: ["ecommerce", "africa", "tanzania", "fashion", "electronics"],
+  },
+  {
+    name: "Alibaba",
+    url: "https://www.alibaba.com/",
+    description: "Global wholesale marketplace connecting buyers with manufacturers and suppliers.",
+    category: "Shopping",
+    tags: ["wholesale", "b2b", "marketplace", "suppliers", "manufacturing"],
+  },
 
   // Fashion
   {
