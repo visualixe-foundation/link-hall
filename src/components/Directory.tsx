@@ -210,50 +210,57 @@ export default function Directory({ sites }: { sites: Site[] }) {
             <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-faint">
               Categories
             </p>
-            <nav className="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0">
-              <button
-                type="button"
-                onClick={() => onCategoryChange(null)}
-                className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-left text-sm font-medium transition-colors ${
-                  activeCategory === null
-                    ? "bg-accent text-white shadow-sm"
-                    : "text-soft hover:bg-accent-soft hover:text-accent-hover"
-                }`}
-              >
-                All sites{" "}
-                <span
-                  className={`tabular-nums ${
-                    activeCategory === null ? "text-white/75" : "text-faint"
+            <div className="relative">
+              <nav className="flex gap-2 overflow-x-auto pb-1 pr-8 scrollbar-none lg:flex-col lg:overflow-visible lg:pb-0 lg:pr-0">
+                <button
+                  type="button"
+                  onClick={() => onCategoryChange(null)}
+                  className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-left text-sm font-medium transition-colors ${
+                    activeCategory === null
+                      ? "bg-accent text-white shadow-sm"
+                      : "text-soft hover:bg-accent-soft hover:text-accent-hover"
                   }`}
                 >
-                  ({sites.length})
-                </span>
-              </button>
-              {categories.map((cat) => {
-                const active = activeCategory === cat;
-                return (
-                  <button
-                    type="button"
-                    key={cat}
-                    onClick={() => onCategoryChange(cat)}
-                    className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-left text-sm font-medium transition-colors ${
-                      active
-                        ? "bg-accent text-white shadow-sm"
-                        : "text-soft hover:bg-accent-soft hover:text-accent-hover"
+                  All sites{" "}
+                  <span
+                    className={`tabular-nums ${
+                      activeCategory === null ? "text-white/75" : "text-faint"
                     }`}
                   >
-                    {cat}{" "}
-                    <span
-                      className={`tabular-nums ${
-                        active ? "text-white/75" : "text-faint"
+                    ({sites.length})
+                  </span>
+                </button>
+                {categories.map((cat) => {
+                  const active = activeCategory === cat;
+                  return (
+                    <button
+                      type="button"
+                      key={cat}
+                      onClick={() => onCategoryChange(cat)}
+                      className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-left text-sm font-medium transition-colors ${
+                        active
+                          ? "bg-accent text-white shadow-sm"
+                          : "text-soft hover:bg-accent-soft hover:text-accent-hover"
                       }`}
                     >
-                      ({categoryCounts.get(cat) ?? 0})
-                    </span>
-                  </button>
-                );
-              })}
-            </nav>
+                      {cat}{" "}
+                      <span
+                        className={`tabular-nums ${
+                          active ? "text-white/75" : "text-faint"
+                        }`}
+                      >
+                        ({categoryCounts.get(cat) ?? 0})
+                      </span>
+                    </button>
+                  );
+                })}
+              </nav>
+              {/* Right-edge fade — hints that more categories exist on mobile */}
+              <div
+                className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-canvas to-transparent lg:hidden"
+                aria-hidden="true"
+              />
+            </div>
           </div>
         </aside>
 
