@@ -219,6 +219,13 @@ export const sites: Site[] = [
     category: "Tools",
     tags: ["marketing", "google", "brand", "ai"],
   },
+  {
+    name: "Loggy3",
+    url: "https://loggy3.com/",
+    description: "Desktop app that pays you for recording how you use your computer — helps train AI models.",
+    category: "Tools",
+    tags: ["earn", "recording", "ai training", "screen", "desktop"],
+  },
 
   // Learning
   {
