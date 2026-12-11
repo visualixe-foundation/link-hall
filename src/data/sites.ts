@@ -13,6 +13,7 @@ export const CATEGORIES = [
   "Playlist Transfer",
   "Shopping",
   "Fashion",
+  "Money",
   "Fun",
 ] as const;
 
@@ -218,13 +219,6 @@ export const sites: Site[] = [
     description: "Google Labs AI tool for on-brand marketing campaigns and creatives.",
     category: "Tools",
     tags: ["marketing", "google", "brand", "ai"],
-  },
-  {
-    name: "Loggy3",
-    url: "https://loggy3.com/",
-    description: "Desktop app that pays you for recording how you use your computer — helps train AI models.",
-    category: "Tools",
-    tags: ["earn", "recording", "ai training", "screen", "desktop"],
   },
 
   // Learning
@@ -548,6 +542,15 @@ export const sites: Site[] = [
     description: "Official FC Barcelona merchandise and kits.",
     category: "Fashion",
     tags: ["football", "merchandise", "barca"],
+  },
+
+  // Money
+  {
+    name: "Loggy3",
+    url: "https://loggy3.com/",
+    description: "Desktop app that pays you for recording how you use your computer — helps train AI models.",
+    category: "Money",
+    tags: ["earn", "recording", "ai training", "screen", "desktop"],
   },
 
   // Fun
