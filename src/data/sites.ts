@@ -513,6 +513,13 @@ export const sites: Site[] = [
     category: "Shopping",
     tags: ["wholesale", "b2b", "marketplace", "suppliers", "manufacturing"],
   },
+  {
+    name: "Ahaverse Shop",
+    url: "https://shop.ahaverse.com/",
+    description: "Official Scissor Seven merchandise store — hoodies, figures, blind boxes, and more.",
+    category: "Shopping",
+    tags: ["merchandise", "anime", "scissor seven", "figures", "hoodies"],
+  },
 
   // Fashion
   {
