@@ -520,6 +520,13 @@ export const sites: Site[] = [
     category: "Shopping",
     tags: ["merchandise", "anime", "scissor seven", "figures", "hoodies"],
   },
+  {
+    name: "ThermoFlask",
+    url: "https://thermoflask.com/",
+    description: "Insulated water bottles, tumblers, and food jars that keep drinks hot or cold.",
+    category: "Shopping",
+    tags: ["bottles", "insulated", "hydration", "tumblers", "food jars"],
+  },
 
   // Fashion
   {
