@@ -13,66 +13,19 @@ export async function GET() {
           alignItems: "center",
           justifyContent: "center",
           background: "#0D9488",
-          borderRadius: 40,
         }}
       >
         <div
           style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
             width: 88,
             height: 88,
             borderRadius: 999,
             background: "#FFFFFF",
-          }}
-        />
-        {/* crosshair lines */}
-        <div
-          style={{
-            position: "absolute",
-            width: 4,
-            height: 36,
-            background: "#CCFBF1",
-            top: 28,
-            borderRadius: 2,
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            width: 4,
-            height: 36,
-            background: "#CCFBF1",
-            bottom: 28,
-            borderRadius: 2,
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            height: 4,
-            width: 36,
-            background: "#CCFBF1",
-            left: 28,
-            borderRadius: 2,
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            height: 4,
-            width: 36,
-            background: "#CCFBF1",
-            right: 28,
-            borderRadius: 2,
+            display: "flex",
           }}
         />
       </div>
     ),
-    {
-      width: 192,
-      height: 192,
-    }
+    { width: 192, height: 192 }
   );
 }
