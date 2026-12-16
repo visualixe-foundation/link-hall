@@ -527,6 +527,20 @@ export const sites: Site[] = [
     category: "Shopping",
     tags: ["bottles", "insulated", "hydration", "tumblers", "food jars"],
   },
+  {
+    name: "CozyCo",
+    url: "https://cozycorobe.com",
+    description: "Sherpa-lined heated robes and wearable blankets with multiple heat levels for everyday warmth.",
+    category: "Shopping",
+    tags: ["heated robe", "blanket", "sherpa", "winter", "comfort"],
+  },
+  {
+    name: "Bedsure",
+    url: "https://bedsure.com",
+    description: "Affordable cozy bedding — blankets, sheets, comforters, and heated throws for home comfort.",
+    category: "Shopping",
+    tags: ["bedding", "blankets", "sheets", "comforters", "home"],
+  },
 
   // Fashion
   {
