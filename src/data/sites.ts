@@ -541,6 +541,13 @@ export const sites: Site[] = [
     category: "Shopping",
     tags: ["bedding", "blankets", "sheets", "comforters", "home"],
   },
+  {
+    name: "Balun",
+    url: "https://balun.com/",
+    description: "IShowSpeed's footwear brand — SPD-01 clogs and Heritage slides for everyday play.",
+    category: "Shopping",
+    tags: ["shoes", "footwear", "sneakers", "clogs", "ishowspeed"],
+  },
 
   // Fashion
   {
