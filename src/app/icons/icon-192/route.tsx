@@ -12,7 +12,7 @@ export async function GET() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#0D9488",
+          background: "#1034A6",
         }}
       >
         <div
