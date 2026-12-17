@@ -15,6 +15,8 @@ const config: Config = {
         accent: "rgb(var(--accent) / <alpha-value>)",
         "accent-soft": "rgb(var(--accent-soft) / <alpha-value>)",
         "accent-hover": "rgb(var(--accent-hover) / <alpha-value>)",
+        scarlet: "rgb(var(--scarlet) / <alpha-value>)",
+        "scarlet-soft": "rgb(var(--scarlet-soft) / <alpha-value>)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
