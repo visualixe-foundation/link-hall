@@ -34,7 +34,7 @@ export default function OpenGraphImage() {
               width: "16px",
               height: "16px",
               borderRadius: "999px",
-              backgroundColor: "#14B8A6",
+              backgroundColor: "#1034A6",
             }}
           />
           <div
@@ -43,7 +43,7 @@ export default function OpenGraphImage() {
               fontWeight: 600,
               letterSpacing: "0.06em",
               textTransform: "uppercase",
-              color: "#14B8A6",
+              color: "#608CE6",
             }}
           >
             Curated directory
