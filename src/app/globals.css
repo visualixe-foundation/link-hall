@@ -9,9 +9,12 @@
   --ink: 17 24 39;
   --soft: 107 114 128;
   --faint: 156 163 175;
-  --accent: 13 148 136;
-  --accent-soft: 204 251 241;
-  --accent-hover: 15 118 110;
+  /* Egyptian Blue primary */
+  --accent: 16 52 166;
+  /* Soft light Egyptian Blue */
+  --accent-soft: 219 228 255;
+  /* Stone Blue for hover */
+  --accent-hover: 0 104 141;
   --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
   --shadow-card-hover: 0 4px 12px rgba(16, 24, 40, 0.08), 0 2px 4px rgba(16, 24, 40, 0.04);
 }
@@ -23,10 +26,11 @@
   --ink: 231 229 222;
   --soft: 155 154 147;
   --faint: 120 119 113;
-  /* Softer teal — less neon on dark backgrounds */
-  --accent: 20 184 166;
-  --accent-soft: 19 78 74;
-  --accent-hover: 45 212 191;
+  /* Brighter Egyptian Blue for dark mode readability */
+  --accent: 96 140 230;
+  --accent-soft: 30 45 90;
+  /* Stone Blue hover */
+  --accent-hover: 56 160 200;
   --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24), 0 1px 3px rgba(0, 0, 0, 0.2);
   --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.25);
 }
@@ -42,7 +46,7 @@ body {
 
 ::selection {
   background: rgb(var(--accent-soft));
-  color: rgb(var(--accent-hover));
+  color: rgb(var(--accent));
 }
 
 *:focus-visible {
