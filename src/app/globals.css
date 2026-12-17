@@ -15,6 +15,9 @@
   --accent-soft: 219 228 255;
   /* Stone Blue for hover */
   --accent-hover: 0 104 141;
+  /* A little Scarlet Red */
+  --scarlet: 255 36 0;
+  --scarlet-soft: 255 228 220;
   --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
   --shadow-card-hover: 0 4px 12px rgba(16, 24, 40, 0.08), 0 2px 4px rgba(16, 24, 40, 0.04);
 }
@@ -31,6 +34,9 @@
   --accent-soft: 30 45 90;
   /* Stone Blue hover */
   --accent-hover: 56 160 200;
+  /* Scarlet in dark mode */
+  --scarlet: 255 80 50;
+  --scarlet-soft: 60 25 20;
   --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24), 0 1px 3px rgba(0, 0, 0, 0.2);
   --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.25);
 }
@@ -45,8 +51,8 @@ body {
 }
 
 ::selection {
-  background: rgb(var(--accent-soft));
-  color: rgb(var(--accent));
+  background: rgb(var(--scarlet-soft));
+  color: rgb(var(--scarlet));
 }
 
 *:focus-visible {
