@@ -401,8 +401,8 @@ export default function Directory({ sites }: { sites: Site[] }) {
                                     onClick={(e) => onTagClick(tag, e)}
                                     className={`rounded-md px-1.5 py-0.5 text-[11px] transition ${
                                       active
-                                        ? "bg-accent text-white ring-1 ring-accent"
-                                        : "bg-canvas text-faint ring-1 ring-border hover:bg-accent-soft hover:text-accent-hover"
+                                        ? "bg-scarlet text-white ring-1 ring-scarlet"
+                                        : "bg-canvas text-faint ring-1 ring-border hover:bg-scarlet-soft hover:text-scarlet"
                                     }`}
                                     title={`Filter by "${tag}"`}
                                   >
